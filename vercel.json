@@ -1,0 +1,16 @@
+{
+  "rewrites": [
+    {
+      "source": "/nextgen-teachers-program",
+      "destination": "/nextgen-teachers-program.html"
+    },
+    {
+      "source": "/study-links",
+      "destination": "/study-links.html"
+    },
+    {
+      "source": "/class-11-12-chemistry",
+      "destination": "/class-11-12-chemistry.html"
+    }
+  ]
+}
